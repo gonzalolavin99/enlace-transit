@@ -1,0 +1,169 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font: 16px system-ui;
+  background: #f2f1ea;
+  color: #152541;
+}
+main {
+  max-width: 1220px;
+  padding: 26px;
+  margin: auto;
+}
+header,
+section,
+.legend {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+header {
+  border-bottom: 2px solid;
+  padding-bottom: 20px;
+}
+b {
+  font-size: 29px;
+  letter-spacing: -1px;
+}
+span,
+small,
+label,
+footer {
+  font: 13px monospace;
+}
+h1,
+h2 {
+  font-size: clamp(34px, 5vw, 54px);
+  letter-spacing: -2px;
+  margin: 24px 0;
+}
+.controls,
+.grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr 1fr;
+  align-items: end;
+  gap: 14px;
+}
+label {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+button,
+input,
+select {
+  font: 600 16px system-ui;
+  color: inherit;
+  background: white;
+  border: 1px solid #d5d5ce;
+  border-radius: 10px;
+  padding: 12px;
+  height: 50px;
+  min-width: 0;
+  width: 100%;
+}
+button {
+  background: #ffcf42;
+  font-size: 21px;
+  border: 0;
+}
+.grid {
+  grid-template-columns: 2fr 1fr;
+  align-items: stretch;
+  margin: 24px 0;
+}
+article,
+aside {
+  background: white;
+  padding: 26px;
+  border-radius: 18px;
+}
+article {
+  background-image: radial-gradient(#e4e7ec 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+aside {
+  background: #162743;
+  color: white;
+}
+aside h2 {
+  color: #ffcf42;
+  margin: 10px 0;
+}
+aside p,
+small {
+  color: #cad7eb;
+}
+.leg,
+details {
+  margin-top: 18px;
+  border-top: 1px solid #485674;
+  padding-top: 16px;
+}
+svg {
+  width: 100%;
+  margin: 18px 0;
+}
+polyline {
+  fill: none;
+  stroke-width: 10;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+g,
+button,
+summary {
+  cursor: pointer;
+}
+circle {
+  stroke: #152541;
+  stroke-width: 3;
+}
+g:hover circle {
+  fill: #ffcf42;
+}
+text {
+  font: bold 16px system-ui;
+  paint-order: stroke;
+  stroke: white;
+  stroke-width: 5px;
+}
+i {
+  font: bold 14px monospace;
+  padding: 5px 8px;
+  background: black;
+  color: white;
+  border-radius: 6px;
+  margin-right: 8px;
+}
+.legend {
+  font-size: 13px;
+  row-gap: 18px;
+}
+footer {
+  line-height: 1.6;
+}
+@media (max-width: 820px) {
+  .grid {
+    grid-template-columns: 100%;
+  }
+  .controls {
+    grid-template-columns: 1fr auto 1fr;
+  }
+  .controls label:last-child {
+    grid-column: 1/-1;
+  }
+  main,
+  article {
+    padding: 14px;
+  }
+  text {
+    font-size: 19px;
+  }
+  span {
+    font-size: 11px;
+  }
+}
